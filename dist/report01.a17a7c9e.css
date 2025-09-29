@@ -1,0 +1,65 @@
+.todo-list {
+  background-color: #adff2f;
+  border: 1px solid #000;
+  border-radius: .5rem;
+  flex-direction: column;
+  padding: .5rem;
+  display: flex;
+
+  & .todo-list-head {
+    color: #000;
+    border-bottom: 1px solid gray;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: .2rem;
+    font-family: serif;
+    font-size: 120%;
+    font-style: oblique;
+    font-weight: bold;
+    display: flex;
+  }
+
+  & .todo-list-task-input {
+    justify-content: space-between;
+    gap: .3rem;
+    margin-top: .3rem;
+    display: flex;
+
+    & input[type="text"] {
+      border: 1px solid #000;
+      border-radius: .4rem;
+      flex: 1;
+      padding: .4rem;
+      font-size: .95rem;
+    }
+  }
+
+  & .todo-list-task-list {
+    flex-direction: column;
+    display: flex;
+  }
+
+  & .todo-list-task {
+    border-bottom: 1px dotted gray;
+    justify-content: space-between;
+    align-items: center;
+    gap: .3rem;
+    height: 2.2rem;
+    display: flex;
+  }
+
+  & .todo-list-description {
+    flex: 1;
+  }
+
+  & .todo-list-completed .todo-list-description {
+    text-decoration: line-through 1px double gray;
+  }
+
+  & .error-message {
+    color: red;
+    margin-top: .3rem;
+    font-style: italic;
+  }
+}
+/*# sourceMappingURL=report01.a17a7c9e.css.map */

@@ -1,0 +1,78 @@
+/* ToDoリスト用 CSS */
+/* ここから */
+/* ToDoリスト用 CSS */
+
+/* ToDoリスト用 CSS（Nesting対応＋美观设计） */
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid black;
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  background-color: greenyellow;
+
+  .todo-list-head {
+    font-size: 120%;
+    font-family: serif;
+    font-weight: bold;
+    font-style: oblique;
+    color: black;
+    border-bottom: 1px solid grey;
+    padding-bottom: 0.2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .todo-list-overdue {
+    background-color: hsl(0, 87%, 90%);
+  }
+
+  .todo-list-task-input {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.3rem;
+
+    margin-top: 0.3rem;
+
+    input[type="text"] {
+      flex: 1;
+      padding: 0.4rem;
+      border: 1px solid black;
+      border-radius: 0.4rem;
+      font-size: 0.95rem;
+    }
+  }
+
+  .todo-list-task-list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .todo-list-task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.3rem;
+    height: 2.2rem;
+    border-bottom: 1px dotted grey;
+  }
+
+  .todo-list-description {
+    flex: 1;
+  }
+
+  .todo-list-completed .todo-list-description {
+    text-decoration: line-through grey double 1px;
+  }
+
+  .error-message {
+    color: red;
+    font-style: italic;
+    margin-top: 0.3rem;
+  }
+}
+
+
+/* ここまで */

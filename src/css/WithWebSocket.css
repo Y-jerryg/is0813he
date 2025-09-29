@@ -1,0 +1,30 @@
+/* [参考例] WithWebSocket コンポーネント用の CSS クラス */
+
+.with-websocket {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+
+  .with-websocket-control {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    display: flex;
+    flex-direction: row;
+    gap: 0.25rem;
+    align-items: center;
+  }
+
+  .with-websocket-control span::before {
+    content: '[';
+  }
+
+  .with-websocket-control span::after {
+    content: ']';
+  }
+
+  .with-websocket-disconnected {
+    color: hsl(var(--error-hue), 100%, 40%);
+  }
+}

@@ -1,0 +1,92 @@
+.authenticate {
+  flex-direction: column;
+  gap: .25rem;
+  display: flex;
+  position: relative;
+
+  & .authenticate-login {
+    flex-direction: column;
+    gap: .25rem;
+    display: flex;
+
+    & > label {
+      gap: .25rem;
+      display: flex;
+
+      & > span:first-child {
+        text-align: right;
+        flex: 50%;
+      }
+
+      & > span:nth-child(2) {
+        text-align: left;
+        flex: 50%;
+      }
+    }
+
+    & input {
+      width: 8rem;
+      font-size: 100%;
+    }
+
+    & > button {
+      cursor: pointer;
+      background: #f8f9fa;
+      border: 1px solid #ccc;
+      border-radius: .3rem;
+      align-self: center;
+      margin: .1rem;
+      padding: .3rem .8rem;
+      transition: background .2s;
+    }
+
+    & > button:hover {
+      background: #e9ecef;
+    }
+
+    & > button:first-of-type {
+      color: #fff;
+      background: #007bff;
+      border-color: #007bff;
+    }
+
+    & > button:first-of-type:hover {
+      background: #0056b3;
+    }
+  }
+
+  & .authenticate-logout {
+    align-items: center;
+    gap: .25rem;
+    display: flex;
+  }
+}
+
+.with-websocket {
+  flex-direction: column;
+  align-items: stretch;
+  display: flex;
+
+  & .with-websocket-control {
+    flex-direction: row;
+    align-items: center;
+    gap: .25rem;
+    display: flex;
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+
+  & .with-websocket-control span:before {
+    content: "[";
+  }
+
+  & .with-websocket-control span:after {
+    content: "]";
+  }
+
+  & .with-websocket-disconnected {
+    color: hsl(var(--error-hue), 100%, 40%);
+  }
+}
+/*# sourceMappingURL=week10-11.5ae04603.css.map */

@@ -1,0 +1,151 @@
+.paint {
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: .3rem;
+  display: flex;
+
+  & canvas {
+    border: 1px dotted gray;
+  }
+
+  & .paint-control {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: .3rem;
+    display: flex;
+
+    & label {
+      gap: .1rem;
+      display: flex;
+    }
+
+    & input[type="number"] {
+      width: 3rem;
+    }
+  }
+}
+
+.authenticate {
+  flex-direction: column;
+  gap: .25rem;
+  display: flex;
+  position: relative;
+
+  & .authenticate-login {
+    flex-direction: column;
+    gap: .75rem;
+    display: flex;
+
+    & > label {
+      gap: .5rem;
+      display: flex;
+
+      & > span:first-child {
+        text-align: right;
+        flex: 50%;
+      }
+
+      & > span:nth-child(2) {
+        text-align: left;
+        flex: 50%;
+      }
+    }
+
+    & input {
+      width: 8rem;
+      font-size: 100%;
+    }
+
+    & > button {
+      cursor: pointer;
+      background: #f8f9fa;
+      border: 1px solid #ccc;
+      border-radius: .3rem;
+      align-self: center;
+      margin: .1rem;
+      padding: .3rem .8rem;
+      transition: background .2s;
+    }
+
+    & > button:hover {
+      background: #e9ecef;
+    }
+
+    & .buttonlogin {
+      color: #fff;
+      cursor: pointer;
+      background-color: #007bff;
+      border: 1px solid #007bff;
+      border-radius: .3rem;
+      padding: .3rem .8rem;
+      font-size: 1rem;
+    }
+
+    & .buttonreg {
+      color: #fff;
+      cursor: pointer;
+      background-color: #17a2b8;
+      border: 1px solid #17a2b8;
+      border-radius: .3rem;
+      padding: .3rem .8rem;
+      font-size: 1rem;
+    }
+
+    & .buttonconf {
+      color: #fff;
+      cursor: pointer;
+      background-color: #28a745;
+      border: 1px solid #28a745;
+      border-radius: .3rem;
+      padding: .3rem .8rem;
+      font-size: 1rem;
+    }
+
+    & .buttonbackLogin {
+      color: #212529;
+      cursor: pointer;
+      background-color: #ffc107;
+      border: 1px solid #ffc107;
+      border-radius: .3rem;
+      padding: .3rem .8rem;
+      font-size: 1rem;
+    }
+  }
+
+  & .authenticate-logout {
+    align-items: center;
+    gap: .25rem;
+    display: flex;
+  }
+}
+
+.with-websocket {
+  flex-direction: column;
+  align-items: stretch;
+  display: flex;
+
+  & .with-websocket-control {
+    flex-direction: row;
+    align-items: center;
+    gap: .25rem;
+    display: flex;
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+
+  & .with-websocket-control span:before {
+    content: "[";
+  }
+
+  & .with-websocket-control span:after {
+    content: "]";
+  }
+
+  & .with-websocket-disconnected {
+    color: hsl(var(--error-hue), 100%, 40%);
+  }
+}
+/*# sourceMappingURL=week12.a4797a58.css.map */

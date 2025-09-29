@@ -1,0 +1,31 @@
+/**
+ * MarkdownRenderer.css
+ */
+/* markdown-rendererのカスタマイズ */
+.markdown-renderer {
+
+  * {
+    /* 上下方向のmarginを0にする */
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  /* 引用部分のスタイル */
+  blockquote {
+    border-left: 0.25rem solid hsl(0, 0%, 80%);
+    /* 引用部分の左側に線を表示 */
+    padding-left: 1rem;
+    margin-left: 0;
+  }
+
+  /* コードブロックのスタイル */
+  pre {
+    margin-top: revert;
+    /* marginはもとのままにする */
+    margin-bottom: revert;
+    /* marginはもとのままにする */
+    background-color: hsl(0, 0%, 95%);
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+  }
+}

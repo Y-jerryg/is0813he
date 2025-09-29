@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "【提出用ZIPファイルの作成】",
+      "type": "npm",
+      "script": "zip",
+      "problemMatcher": [],
+    },
+    {
+      "label": "【ビルド】npm: build",
+      "type": "npm",
+      "script": "build",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [],
+    },
+    {
+      "label": "【開発サーバ起動】npm: dev",
+      "type": "npm",
+      "script": "dev",
+      "problemMatcher": [],
+    }
+  ]
+}

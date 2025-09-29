@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head><script type="module" src="/report01.195f8dde.js"></script><link rel="stylesheet" href="/week10-11.4b4536e4.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第１０－１１週ミニ課題</title>
+  <link rel="stylesheet" href="/index.dcb108fa.css">
+</head>
+
+<body>
+  <header>
+    <a href="/index.html">表紙に戻る</a>
+    <h1>第１０－１１週ミニ課題<br>（テキストチャット）</h1>
+    <!-- 各自の学生証番号と名前で置き換えること -->
+    <div class="namebox">26002205288<br>YAN Jianrui</div>
+  </header>
+  <main>
+    <!-- Reactコンポーネントを配置する．-->
+    <div id="root"></div>
+  </main>
+  <!-- JavaScript の定義 -->
+  <script type="module" src="/week10-11.245a1651.js"></script>
+</body>
+
+</html>

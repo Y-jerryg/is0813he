@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第３週ミニ課題</title>
+  <link rel="stylesheet" href="./css/default.css">
+</head>
+
+<body>
+  <header>
+    <a href="./index.html">表紙に戻る</a>
+    <h1>第３週ミニ課題<br>
+      （Web API <code>/mock-todo</code> の呼び出し）
+    </h1>
+    <!-- 各自の学生証番号と名前で置き換えること -->
+    <div class="namebox">26002205288<br>YAN Jianrui</div>
+  </header>
+  <main>
+    <!-- ここから -->
+    <section>
+      <h3>タスクの一覧</h3>
+      <button type="button" id="get-task-list">更新</button>
+      <pre id="task-list"></pre>
+    </section>
+    <section>
+      <h3>タスクの追加</h3>
+      <input type="text" id="task-input" placeholder="タスク">
+      <button type="button" id="add-task">追加</button>
+    </section>
+    <section>
+      <h3>すべてのタスクの削除</h3>
+      <button type="button" id="delete-all-tasks">すべてのタスクの削除
+      </button>
+    </section>
+    <!-- ここまで -->
+    <!-- JavaScript のファイルを読み込む -->
+    <script type="module" src="./js/week03.js"></script>
+</body>
+
+</html>
